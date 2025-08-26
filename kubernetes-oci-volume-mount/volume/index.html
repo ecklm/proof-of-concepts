@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>These are not the droids...</title>
+  <style>
+    :root { --bg:#0b0d10; --fg:#e6edf3; --accent:#8ab4f8; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: radial-gradient(1200px 800px at 50% -20%, #1a2333 0%, #0b0d10 60%);
+      color: var(--fg);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      display: grid;
+      place-items: center;
+    }
+    .card {
+      width: min(100% - 2rem, 960px);
+      padding: 1.5rem;
+      border: 1px solid #233044;
+      border-radius: 16px;
+      background: #0f141bcc;
+      box-shadow: 0 10px 40px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.04);
+    }
+    h1 {
+      margin: 0 0 1rem 0;
+      font-size: clamp(1.4rem, 1rem + 2vw, 2.4rem);
+      line-height: 1.2;
+      letter-spacing: .2px;
+      text-align: center;
+      color: var(--fg);
+    }
+    .subtitle { text-align:center; color:#a7b3c4; margin: 0 0 1rem 0; }
+    pre {
+      margin: 0;
+      padding: 1rem;
+      overflow: auto;
+      background: #0b1117;
+      border: 1px solid #1f2b3a;
+      border-radius: 12px;
+      line-height: 1.1;
+      font-size: clamp(10px, 1vw + 8px, 14px);
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Monaco, monospace;
+      color: #dfe7f1;
+    }
+    .quote { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>These are not the droids you are looking for</h1>
+    <p class="subtitle">— Obi‑Wan Kenobi</p>
+    <pre aria-label="ASCII art: Obi-Wan Kenobi saying the line"><code>
+  .--------------------------------------------------------------.
+  | <span class="quote">"These are not the droids you are looking for."</span> |
+  '--------------------------------------------------------------'
+                                \
+                                 \
+                                  ______
+                                 / ____ \
+                                / / __ \ \
+                               | | |  | | |
+                               | | |__| | |
+                                \ \____/ /
+                                 |______|
+                                /|  __  |\
+                               / | |  | | \
+                              /  | |__| |  \
+                                 |  __  |
+                                 | |  | |
+                                 | |  | |
+                                /|_|  |_|\
+                               /  /____\  \
+                              /__/      \__\
+                                 ||  ||
+                                 ||  ||
+                                 ||  ||
+                                 ||  ||
+                                 ||  ||
+                               ============
+                                 (saber)
+    </code></pre>
+  </main>
+</body>
+</html>
