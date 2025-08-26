@@ -28,7 +28,7 @@ spec:
         - name: pages
           image:
             reference: ecklm/proof-of-concepts.kubernetes-oci-volume-mount.not-the-droids:1.0.0
-            pullPolicy: Always
+            pullPolicy: IfNotPresent
 
 ---
 apiVersion: v1
