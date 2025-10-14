@@ -7,7 +7,9 @@ metadata:
 spec:
   sourceRepos:
     - '*'
-  clusterResourceWhitelist: []
+  clusterResourceWhitelist:
+    - group: '*'
+      kind: '*'
   destinations:
     - namespace: '*'
       server: '*'
@@ -27,11 +29,11 @@ spec:
   source:
     repoURL: https://github.com/ecklm/proof-of-concepts.git
     targetRevision: master
-    path: /proof-of-concepts/argocd-app-of-app-deletion/apps
+    path: argocd-app-of-app-deletion/apps
   project: argocd-app-of-apps-deletion
   syncPolicy:
     automated:
       enabled: true
       allowEmpty: true
       prune: true
-      selfHeal: true
+      selfHeal: false
