@@ -1,0 +1,40 @@
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: ingress-nginx
+  namespace: argocd
+spec:
+  project: argocd-app-of-apps-deletion
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: ingress
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+  sources:
+    - repoURL: https://kubernetes.github.io/ingress-nginx
+      chart: ingress-nginx
+      targetRevision: 4.12.3
+      helm:
+        valuesObject:
+          rbac:
+            create: true
+
+          controller:
+            serviceAccount:
+              create: true
+              name: ingress-nginx
+
+            admissionWebhooks:
+              enabled: true
+
+            service:
+              targetPorts:
+                https: "https"
+            publishService:
+              enabled: "true"
+            replicaCount: 3
