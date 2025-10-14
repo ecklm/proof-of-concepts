@@ -26,7 +26,7 @@ spec:
     server: https://kubernetes.default.svc
   source:
     repoURL: https://github.com/ecklm/proof-of-concepts.git
-    targetRevision: main
+    targetRevision: master
     path: /proof-of-concepts/argocd-app-of-app-deletion/apps
   project: argocd-app-of-apps-deletion
   syncPolicy:
